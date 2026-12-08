@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo académico de ejemplo sobre el patrimonio natural y cultural de Suchitoto, El Salvador.">
+  <meta name="theme-color" content="#214b3b">
+  <title>Patrimonio de Suchitoto | Catálogo académico</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Patrimonio de Suchitoto, inicio">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Patrimonio <span class="brand-light">de Suchitoto</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#catalogo">Fichas</a>
+        <a href="#conservar">Conservación</a>
+        <a href="#fuentes">Fuentes y créditos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Memoria viva · El Salvador</p>
+          <h1>Un territorio, muchas historias que cuidar.</h1>
+          <p class="hero-intro">Un catálogo académico para conocer y valorar el patrimonio natural y cultural de Suchitoto, Cuscatlán.</p>
+          <a class="button button-light" href="#catalogo">Explorar las fichas <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/images/lago-suchitlan.svg" alt="Ilustración editorial de las aguas y montañas del lago Suchitlán">
+          <span class="art-caption">Ilustración de ejemplo · lago Suchitlán</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <aside class="notice" role="note">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p><strong>Aviso académico:</strong> las fichas, descripciones, condiciones de conservación y referencias de este sitio son datos de prueba/relleno. Se incluyen únicamente como ejemplo y deben verificarse y reemplazarse con investigación de campo y fuentes confiables antes de cualquier uso académico o público.</p>
+      </aside>
+    </div>
+
+    <section class="intro-section container" aria-labelledby="sobre-title">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">Sobre este proyecto</p>
+        <h2 id="sobre-title">Conocer para conservar</h2>
+      </div>
+      <p class="intro-text">Suchitoto reúne paisajes lacustres, memoria histórica y expresiones comunitarias. Este sitio propone una forma sencilla de documentar esos valores mediante fichas técnicas accesibles, que pueden ampliarse con participación local y evidencia verificada.</p>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        <div class="section-heading catalog-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">Catálogo demostrativo</p>
+            <h2>Fichas patrimoniales</h2>
+            <p class="section-lead">Explora los ejemplos y abre cada ficha para consultar sus campos completos.</p>
+          </div>
+          <span class="catalog-count" id="catalog-count" aria-live="polite"></span>
+        </div>
+        <div class="filters" aria-label="Filtros del catálogo">
+          <label class="filter-field" for="type-filter">
+            <span>Tipo de patrimonio</span>
+            <select id="type-filter">
+              <option value="todos">Todos los tipos</option>
+              <option value="Natural">Natural</option>
+              <option value="Cultural material (mueble)">Cultural material (mueble)</option>
+              <option value="Cultural material (inmueble)">Cultural material (inmueble)</option>
+              <option value="Cultural inmaterial">Cultural inmaterial</option>
+            </select>
+          </label>
+          <label class="filter-field search-field" for="search-input">
+            <span>Buscar por nombre o ubicación</span>
+            <input id="search-input" type="search" placeholder="Ej.: lago, Suchitoto…" autocomplete="off">
+          </label>
+        </div>
+        <div id="catalog-status" class="status-message" role="status" aria-live="polite">Cargando fichas…</div>
+        <div id="catalog-list" class="card-grid"></div>
+      </div>
+    </section>
+
+    <section class="conservation-section" id="conservar">
+      <div class="container conservation-grid">
+        <div>
+          <p class="eyebrow">Cuidar es tarea compartida</p>
+          <h2>¿Cómo contribuir a la conservación?</h2>
+          <p>Pequeñas acciones sostenidas ayudan a que el patrimonio siga siendo parte de la vida comunitaria.</p>
+        </div>
+        <ul class="action-list">
+          <li><span>01</span><p>Documenta relatos, fotografías y prácticas con autorización de las personas portadoras.</p></li>
+          <li><span>02</span><p>Reduce residuos y respeta la fauna, la vegetación y las zonas de visita en los espacios naturales.</p></li>
+          <li><span>03</span><p>Apoya a guías, talleres y emprendimientos locales que promueven un turismo responsable.</p></li>
+          <li><span>04</span><p>Comparte hallazgos con la comunidad y consulta a las instituciones competentes antes de intervenir un bien.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sources-section container" id="fuentes">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">Transparencia</p>
+        <h2>Fuentes y créditos</h2>
+      </div>
+      <div class="sources-grid">
+        <div>
+          <h3>Referencias de consulta</h3>
+          <p>Las referencias incluidas en las fichas son orientativas y requieren verificación bibliográfica. Los datos atribuidos a observación, entrevistas o recorridos de campo son simulados; no se realizaron actividades de campo para este ejemplo.</p>
+          <ul class="source-list">
+            <li>Asamblea Legislativa de la República de El Salvador. (2005). <em>Ley de Áreas Naturales Protegidas</em>. Diario Oficial, 366(32). Referencia legal para verificar categorías y declaratorias.</li>
+            <li>Ministerio de Medio Ambiente y Recursos Naturales. (s. f.). <em>Información sobre biodiversidad y áreas naturales protegidas de El Salvador</em>. Recurso institucional sugerido; consultar la publicación vigente.</li>
+            <li>Ministerio de Cultura de El Salvador. (s. f.). <em>Inventarios y documentación del patrimonio cultural</em>. Recurso institucional sugerido; confirmar registros y datos antes de citar.</li>
+          </ul>
+        </div>
+        <div class="credits-box">
+          <h3>Créditos de imágenes</h3>
+          <p>Las dos imágenes del sitio son ilustraciones SVG originales creadas para este prototipo, no fotografías documentales de los bienes.</p>
+          <p><strong>Autoría:</strong> equipo del proyecto (ilustración de ejemplo). <strong>Licencia propuesta:</strong> CC BY 4.0, sujeta a confirmación al reemplazar los recursos.</p>
+          <p>Si se añaden fotografías, registra autoría, fuente, licencia y fecha de consulta en la ficha correspondiente.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Proyecto académico demostrativo · Suchitoto, El Salvador</p>
+      <a href="#contenido">Volver al inicio ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
