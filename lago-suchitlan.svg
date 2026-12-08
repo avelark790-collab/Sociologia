@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración del lago Suchitlán</title>
+  <desc id="desc">Montañas verdes rodean un lago azul bajo un cielo cálido, con aves en vuelo.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f2bc83"/><stop offset="1" stop-color="#f5e2bd"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#4f9d99"/><stop offset="1" stop-color="#236878"/></linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#sky)"/>
+  <circle cx="695" cy="126" r="52" fill="#f8e5ac"/>
+  <path d="M0 282 127 180l101 91 142-144 139 150 112-100 140 118 139-95v190H0Z" fill="#789077"/>
+  <path d="m0 330 141-105 105 93 141-119 148 132 102-81 144 99 119-75v103H0Z" fill="#456f5b"/>
+  <path d="M0 323c143-20 247 22 367 2 170-28 333-6 533-24v259H0Z" fill="url(#water)"/>
+  <path d="M0 390c173-19 268 27 418 5 163-24 305 1 482-13M34 455c111-12 210 12 321 0m247 19c98-16 189 2 267-9" fill="none" stroke="#aad0be" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <path d="M152 303c35-21 68-18 105 0-35-7-68-5-105 0m457-12c28-23 60-25 91-8-32-7-60-4-91 8m35-60c19-15 40-15 60-5-21-3-39 0-60 5" fill="#263e35"/>
+  <path d="M0 520c152-26 247-11 360 2 151 18 287-25 540-4v42H0Z" fill="#284c3c"/>
+</svg>

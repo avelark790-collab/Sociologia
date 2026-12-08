@@ -1,0 +1,48 @@
+[
+  {
+    "id": "lago-suchitlan",
+    "nombreOficialYPopular": "Embalse Cerrón Grande (lago Suchitlán)",
+    "tipo": "Natural",
+    "categoriaProteccion": "No se atribuye una categoría de área natural protegida a este ejemplo. La designación Ramsar del Complejo Güija no corresponde al lago Suchitlán; cualquier estatus aplicable debe verificarse con MARN.",
+    "ubicacion": "Municipio de Suchitoto, departamento de Cuscatlán; litoral y zona de navegación del embalse Cerrón Grande. Coordenadas de referencia ilustrativas: 13.93° N, 89.04° O.",
+    "descripcion": "El embalse Cerrón Grande, conocido localmente como lago Suchitlán, forma un amplio paisaje de agua dulce al norte de Suchitoto. Sus orillas, islas y humedales estacionales ofrecen hábitat a diversas especies y sostienen actividades de pesca y recreación. La presencia del agua transformó el paisaje regional y forma parte de la memoria contemporánea de las comunidades ribereñas. Este resumen es enteramente demostrativo y no sustituye un inventario ecológico.",
+    "valorPatrimonial": "Valor ecológico por sus ambientes acuáticos y ribereños; valor paisajístico y recreativo; e importancia social para la pesca, la navegación y la identidad de las comunidades cercanas.",
+    "estadoConservacion": "Estado y amenazas no evaluados para este prototipo. Como aspectos que un estudio debería verificar se proponen la calidad del agua, residuos, cambios de uso de suelo, presión pesquera y efectos estacionales sobre hábitats y fauna.",
+    "tipoConservacionAplicable": "Medidas de manejo sugeridas para evaluación: monitoreo participativo de agua y biodiversidad, manejo adecuado de residuos, pesca responsable, protección de vegetación ribereña y coordinación de visitas con guías locales y autoridades ambientales.",
+    "actoresInvolucrados": "A validar con la comunidad: habitantes y asociaciones de pescadores, guías y prestadores turísticos, Alcaldía Municipal de Suchitoto, Ministerio de Medio Ambiente y Recursos Naturales (MARN), centros educativos y organizaciones ambientales.",
+    "imagen": {
+      "src": "assets/images/lago-suchitlan.svg",
+      "alt": "Ilustración conceptual de un lago entre montañas con aves en vuelo",
+      "credito": "Ilustración SVG original de ejemplo, creada para este prototipo; no es una fotografía del sitio.",
+      "licencia": "Licencia propuesta CC BY 4.0; confirmar antes de reutilizar."
+    },
+    "fuentes": [
+      "Asamblea Legislativa de la República de El Salvador. (2005). Ley de Áreas Naturales Protegidas. Diario Oficial, 366(32). Referencia legal general; no confirma una categoría para este sitio.",
+      "Ministerio de Medio Ambiente y Recursos Naturales. (s. f.). Información sobre humedales y biodiversidad de El Salvador. Referencia institucional sugerida, pendiente de localizar y verificar.",
+      "Equipo del proyecto. (2026). Observación de campo simulada sobre paisaje, uso y estado de conservación del embalse [dato de relleno; no se realizó visita de campo]."
+    ]
+  },
+  {
+    "id": "centro-historico-suchitoto",
+    "nombreOficialYPopular": "Conjunto urbano tradicional de Suchitoto (centro histórico)",
+    "tipo": "Cultural material (inmueble)",
+    "categoriaProteccion": "No se confirma en este ejemplo una declaratoria legal específica ni el alcance de protección del conjunto. Verificar inventarios y resoluciones vigentes con el Ministerio de Cultura y la municipalidad.",
+    "ubicacion": "Casco urbano del municipio de Suchitoto, departamento de Cuscatlán; entorno de la plaza central y calles aledañas. Coordenadas de referencia ilustrativas: 13.94° N, 89.03° O.",
+    "descripcion": "El centro de Suchitoto conserva un conjunto urbano de calles, plazas y edificaciones de distintas épocas, con una imagen arquitectónica asociada a la historia local. Sus espacios públicos siguen siendo escenario de comercio, encuentro y actividades culturales. La continuidad de usos cotidianos contribuye al carácter del lugar tanto como sus fachadas. Esta descripción es un modelo de trabajo: los inmuebles, fechas y valores deben documentarse individualmente con fuentes verificables.",
+    "valorPatrimonial": "Valor histórico y arquitectónico por la evolución del asentamiento; valor urbano por sus espacios de encuentro; y valor identitario para residentes, artistas, comerciantes y visitantes.",
+    "estadoConservacion": "No existe una inspección documentada para esta ficha de muestra. Entre los aspectos a evaluar se sugieren el estado de cubiertas y fachadas, humedad, modificaciones incompatibles, mantenimiento, accesibilidad y presión inmobiliaria o turística.",
+    "tipoConservacionAplicable": "Medidas preventivas: inventario fotográfico autorizado, mantenimiento periódico y orientación para intervenciones compatibles. Medidas curativas o de restauración: diagnóstico profesional por inmueble, documentación previa y autorización de las instituciones competentes; evitar obras sin evaluación patrimonial.",
+    "actoresInvolucrados": "A validar con la comunidad: propietarios y residentes, comerciantes, artistas y organizaciones culturales, Alcaldía Municipal de Suchitoto, Ministerio de Cultura, profesionales de conservación y asociaciones de turismo local.",
+    "imagen": {
+      "src": "assets/images/centro-historico.svg",
+      "alt": "Ilustración conceptual de una calle y fachadas tradicionales de Suchitoto",
+      "credito": "Ilustración SVG original de ejemplo, creada para este prototipo; no representa un inmueble documentado.",
+      "licencia": "Licencia propuesta CC BY 4.0; confirmar antes de reutilizar."
+    },
+    "fuentes": [
+      "Ministerio de Cultura de El Salvador. (s. f.). Inventarios y documentación del patrimonio cultural. Referencia institucional sugerida; localizar el registro aplicable y confirmar su vigencia.",
+      "Asamblea Legislativa de la República de El Salvador. (s. f.). Legislación salvadoreña sobre protección del patrimonio cultural. Referencia de consulta; identificar y citar la norma aplicable al inmueble.",
+      "Equipo del proyecto. (2026). Recorrido y entrevista simulados sobre arquitectura y usos del centro de Suchitoto [dato de relleno; no se realizó visita de campo ni entrevista]."
+    ]
+  }
+]

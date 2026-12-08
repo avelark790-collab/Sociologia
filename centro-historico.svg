@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración de una calle tradicional de Suchitoto</title>
+  <desc id="desc">Fachadas cálidas y una torre de iglesia en una plaza bajo un cielo claro.</desc>
+  <rect width="900" height="560" fill="#e9cba0"/>
+  <path d="M0 0h900v235H0Z" fill="#d9e6d9"/>
+  <circle cx="715" cy="104" r="48" fill="#f1c57f"/>
+  <path d="M0 330 340 248l560 66v246H0Z" fill="#c6a47b"/>
+  <path d="M0 105 228 68v278L0 402Z" fill="#c17456"/>
+  <path d="m0 105 228-37v28L0 133Z" fill="#7d513e"/>
+  <path d="M40 166h49v96H40Zm112-19h52v101h-52Z" fill="#f0d7ad"/>
+  <path d="M41 166h49v11H41Zm111-19h52v11h-52Z" fill="#8d5544"/>
+  <path d="m590 107 188 36v239l-188-29Z" fill="#e4b578"/>
+  <path d="m578 99 204 39v19l-204-39Z" fill="#9a6246"/>
+  <path d="M632 174h44v83h-44Zm87 18h44v85h-44Z" fill="#f8e4bf"/>
+  <path d="m330 63 108-22 108 22v314l-216-35Z" fill="#f0d2a4"/>
+  <path d="M317 55 438 29 559 55v20L438 49 317 75Z" fill="#9a6047"/>
+  <path d="M399 196a39 39 0 0 1 78 0v86h-78Z" fill="#96624a"/>
+  <path d="M428 110a10 10 0 0 1 20 0v50h-20Z" fill="#96624a"/>
+  <path d="M433 99h10v-29h-10m-9 10h28" fill="none" stroke="#825340" stroke-width="5"/>
+  <path d="M83 349V281h84v83m511-13v-67h78v78" fill="none" stroke="#754c3b" stroke-width="8"/>
+  <path d="m0 410 900-38v188H0Z" fill="#b9946b"/>
+  <path d="M0 469c200-35 368-37 540-24 126 10 253-17 360-31" fill="none" stroke="#e1c59e" stroke-width="7"/>
+  <path d="M35 480v-81m21 83v-86m714 58v-89m22 87v-91" stroke="#48644b" stroke-width="9"/>
+  <circle cx="36" cy="391" r="35" fill="#557453"/><circle cx="755" cy="355" r="42" fill="#557453"/>
+  <path d="M0 529h900v31H0Z" fill="#714f3d"/>
+</svg>
